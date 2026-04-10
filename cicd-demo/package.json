@@ -10,4 +10,9 @@
   "author": "",
   "license": "ISC",
   "type": "commonjs"
+},
+  "dependencies": {
+    "jest": "^30.3.0"
+  }
 }
+
